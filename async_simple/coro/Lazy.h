@@ -738,7 +738,7 @@ inline Lazy<void> detail::LazyPromise<void>::get_return_object() noexcept {
 /// naturally if we make the allocation function nothrow. This is the reason why
 /// we want to introduce `get_return_object_on_allocation_failure()` to Lazy.
 ///
-/// Note that the optimization may not work in some platforms due the ABI
+/// Note that the optimization may not work in some platforms due to the ABI
 /// limitations. Since they need to consider the case that the destructor of an
 /// exception can throw exceptions.
 template <typename T>

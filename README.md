@@ -18,7 +18,7 @@ and the traditional Future/Promise.
 
 # Quick Experience
 
-We can try async_simple online in [compiler-explorer](https://compiler-explorer.com/z/Tdaesqsqj). Note that `Uthread` cannot be use in compiler-explorer since it requires installation.
+We can try async_simple online in [compiler-explorer](https://compiler-explorer.com/z/Tdaesqsqj). Note that `Uthread` cannot be used in compiler-explorer since it requires installation.
 
 # Get Started
 
@@ -68,7 +68,7 @@ target_link_libraries(<your-target-name> PRIVATE async_simple::async_simple) # d
 
 async_simple is almost header-only. So you can just pass the include path of the install position to your compiler.
 
-But the uthread part of async_simple is not head-only. If you want to use uthread, You need link it manually. The library file is in the install path.
+But the uthread part of async_simple is not header-only. If you want to use uthread, you need to link it manually. The library file is in the install path.
 
 # Compiler Requirement
 
